@@ -45,7 +45,7 @@ void InitESPNow() {
 // config AP SSID
 void configDeviceAP() {
   const char *SSID = "Slave_rightHand";
-  bool result = WiFi.softAP(SSID, "ffkb_rightHand", CHANNEL, 0);
+  bool result = WiFi.softAP(SSID, "YOUR_SOFTAP_PASSWORD", CHANNEL, 0);
   if (!result) {
     Serial.println("AP Config failed.");
   } else {
